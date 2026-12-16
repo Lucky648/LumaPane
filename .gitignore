@@ -1,0 +1,9 @@
+dist*/
+capture/
+*.exe
+*.pdb
+*.bak
+*.log
+settings.json
+__pycache__/
+.vs/

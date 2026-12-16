@@ -1,0 +1,27 @@
+01|极光来信|Aurora Post|幻想|4|aurora|ffefb2
+02|海上日落|Tangerine Sea|自然|2|ocean|fff3ae
+03|玻璃城|Glass City|城市|3|rain|ffa583
+04|远行的灯|Lantern Road|国风|3|temple|ffe2ab
+05|星港|Orbit Harbor|幻想|4|planet|ffe8af
+06|浅滩|Sandbar|自然|1|ocean|fffbde
+07|归途|Last Train|旅途|2|bridge|fff0be
+08|鲸落星河|Whale Song|幻想|4|whale|f4eaff
+09|雾中松林|Misty Pines|自然|0|forest|fff0c9
+10|深夜电台|Night Radio|夜色|4|window|ffd09b
+11|樱色山峦|Spring Ridges|国风|0|temple|fff0d2
+12|海角灯塔|Beacon Point|旅途|3|beacon|ffe2be
+13|蓝调时刻|Blue Hour|城市|3|bridge|ffbb7f
+14|赤沙|Saffron Dunes|旅途|1|desert|fff4cb
+15|月落西湖|Lake Silhouette|国风|4|temple|fff2d2
+16|灯火长街|Neon Quay|城市|3|rain|8cfeff
+17|冰川|Ice Sound|自然|0|forest|fff0cd
+18|孤帆|Paper Sails|旅途|1|sail|ffeec8
+19|等待黎明|Daybreak|插画|0|hiker|ffe2a1
+20|风的轨迹|Trade Winds|自然|1|wind|ffe8ad
+21|雨幕|After Rain|夜色|4|window|ffd18e
+22|流星雨|Perseids|幻想|4|planet|fdd9af
+23|金色海岸|Amber Coast|自然|2|beacon|fff8be
+24|山河入梦|Ink & Pine|国风|0|forest|fffff1
+25|星夜旅人|Stargazer|插画|4|hiker|fff7d1
+26|远山晴雪|Quiet Snow|插画|1|wind|fff6e2
+27|星夜领航员|Starlight|经典|4|sail|ffd894
